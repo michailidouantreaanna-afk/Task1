@@ -1,7 +1,9 @@
 Task 1
 This is how my program works:
 
-So firstly with "with open("C:/Users/antmi/Downloads/plays.txt", "r") as file:":
+First, it creates the variable total_seconds and sets it as 0 so we can add the numbers to it, and it creates the dictionary artists.
+
+So, with "with open("C:/Users/antmi/Downloads/plays.txt", "r") as file:":
 my program opens the specific file and saves it as a variable with the name 'file'.
 Then, with:    " for line in file:
                  parts = line.split("|")
